@@ -1,0 +1,199 @@
+/* =========================================
+   1. CONFIGURACIÓN DEL DESIGN SYSTEM
+   ========================================= */
+:root {
+  /* Paleta de colores corporativa */
+  --color-primario: #2563eb;
+  --color-primario-hover: #1d4ed8;
+  --color-secundario: #64748b;
+  --color-secundario-hover: #475569;
+  --color-exito: #16a34a;
+  --color-error: #dc2626;
+  --color-error-hover: #b91c1c;
+  --color-advertencia: #d97706;
+
+  /* Colores neutros */
+  --color-fondo: #f8fafc;
+  --color-superficie: #ffffff;
+  --color-texto: #1e293b;
+  --color-borde: #cbd5e1;
+
+  /* Tipografía y espaciado */
+  --fuente-base: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --radio-borde: 8px;
+}
+
+/* Regla general del modelo de caja */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente-base);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+.contenedor-guia {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.seccion-ui {
+  background: var(--color-superficie);
+  padding: 1.5rem;
+  border-radius: var(--radio-borde);
+  border: 1px solid var(--color-borde);
+}
+
+.seccion-ui h2 {
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--color-fondo);
+  padding-bottom: 0.5rem;
+}
+
+/* =========================================
+   2. COMPONENTES: BOTONES
+   ========================================= */
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radio-borde);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+  color: #ffffff;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primario {
+  background-color: var(--color-primario);
+}
+.btn-primario:hover {
+  background-color: var(--color-primario-hover);
+}
+
+.btn-secundario {
+  background-color: var(--color-secundario);
+}
+.btn-secundario:hover {
+  background-color: var(--color-secundario-hover);
+}
+
+.btn-peligro {
+  background-color: var(--color-error);
+}
+.btn-peligro:hover {
+  background-color: var(--color-error-hover);
+}
+
+/* =========================================
+   3. COMPONENTES: FORMULARIOS
+   ========================================= */
+.grupo-formulario {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.grupo-formulario label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.campo-input,
+.campo-select {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-borde);
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: var(--color-superficie);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.campo-input:focus,
+.campo-select:focus {
+  outline: none;
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* =========================================
+   4. COMPONENTES: TARJETAS (CARDS)
+   ========================================= */
+.grid-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tarjeta-titulo {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* =========================================
+   5. COMPONENTES: ALERTAS / BADGES (URGENCIA)
+   ========================================= */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 999px;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+/* Urgencia Alta (Error/Rojo) */
+.badge-alta {
+  background-color: #fee2e2;
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+}
+
+/* Urgencia Media (Advertencia/Ámbar) */
+.badge-media {
+  background-color: #fef3c7;
+  color: var(--color-advertencia);
+  border: 1px solid var(--color-advertencia);
+}
+
+/* Urgencia Baja o Resuelto (Éxito/Verde) */
+.badge-baja {
+  background-color: #dcfce7;
+  color: var(--color-exito);
+  border: 1px solid var(--color-exito);
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Kit - Sistema de Gestión de Mascotas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="contenedor-guia">
+      <header>
+        <h1>Librería de Componentes UI - Gestión de Mascotas</h1>
+        <p>Guía visual de estilos reutilizables desarrollada en CSS puro.</p>
+      </header>
+
+      <!-- Sección de Botones -->
+      <section class="seccion-ui">
+        <h2>1. Botones</h2>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap">
+          <button class="btn btn-primario">Registrar Mascota</button>
+          <button class="btn btn-secundario">Cancelar</button>
+          <button class="btn btn-peligro">Eliminar Registro</button>
+        </div>
+      </section>
+
+      <!-- Sección de Formularios -->
+      <section class="seccion-ui">
+        <h2>2. Formularios</h2>
+        <form>
+          <div class="grupo-formulario">
+            <label for="nombre-mascota">Nombre de la Mascota</label>
+            <input
+              type="text"
+              id="nombre-mascota"
+              class="campo-input"
+              placeholder="Ej. Max, Luna..."
+            />
+          </div>
+          <div class="grupo-formulario">
+            <label for="especie">Especie / Tipo</label>
+            <select id="especie" class="campo-select">
+              <option value="">Seleccione una opción...</option>
+              <option value="perro">Canino (Perro)</option>
+              <option value="gato">Felino (Gato)</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+        </form>
+      </section>
+
+      <!-- Sección de Alertas / Badges -->
+      <section class="seccion-ui">
+        <h2>3. Badges de Urgencia y Estado</h2>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap">
+          <span class="badge badge-alta">Urgencia Alta</span>
+          <span class="badge badge-media">Urgencia Media</span>
+          <span class="badge badge-baja">Urgencia Baja / Estable</span>
+        </div>
+      </section>
+
+      <!-- Sección de Tarjetas -->
+      <section class="seccion-ui">
+        <h2>4. Tarjetas de Mascotas (Cards)</h2>
+        <div class="grid-tarjetas">
+          <article class="tarjeta">
+            <span class="badge badge-alta">Urgencia Alta</span>
+            <h3 class="tarjeta-titulo">Rocky - Canino</h3>
+            <p>
+              <strong>Motivo:</strong> Fractura en pata delantera derecha.
+              Requiere atención inmediata.
+            </p>
+            <button class="btn btn-primario">Ver Expediente</button>
+          </article>
+
+          <article class="tarjeta">
+            <span class="badge badge-media">Urgencia Media</span>
+            <h3 class="tarjeta-titulo">Michi - Felino</h3>
+            <p>
+              <strong>Motivo:</strong> Revisión general y esquema de vacunación
+              pendiente.
+            </p>
+            <button class="btn btn-secundario">Ver Expediente</button>
+          </article>
+
+          <article class="tarjeta">
+            <span class="badge badge-baja">Urgencia Baja</span>
+            <h3 class="tarjeta-titulo">Toby - Canino</h3>
+            <p>
+              <strong>Motivo:</strong> Control postoperatorio satisfactorio.
+              Listo para alta.
+            </p>
+            <button class="btn btn-primario">Ver Expediente</button>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
